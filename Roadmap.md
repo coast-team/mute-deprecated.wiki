@@ -23,3 +23,4 @@ Here is a list of all possible features of the future MUTE editor.
 - Gestion de fichiers (à la Overleaf par exemple)
 - Multi cursor, multi selection
 - Supervision/Monitoring des bots (Si on doit mettre à disposition bots, on doit s'assurerr qu'on tient la charge
+- Safari/Edge/IE support
