@@ -8,6 +8,7 @@ Here is a list of all possible features of the future MUTE editor.
 - Service d'annuaire des documents (local / bookmark)
 - Styles
   - Le choix de l'éditeur (faire un tableau comparatif de l'existant)
+- Protection de documents par mot de passe
 - Chat
 - Toolbar
 - Keyboard shortcuts
