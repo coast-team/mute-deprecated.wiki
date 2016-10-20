@@ -22,7 +22,7 @@ Here is a list of all possible features of the future MUTE editor.
 - Mécanisme de confiance
 - Gestion de fichiers (à la Overleaf par exemple)
 - Multi cursor, multi selection
-- Supervision/Monitoring des bots (Si on doit mettre à disposition bots, on doit s'assurerr qu'on tient la charge
+- Supervision/Monitoring des bots (Si on doit mettre à disposition bots, on doit s'assurer qu'on tient la charge
 - Safari/Edge/IE support
 - Markdown (another markup language) syntax support. Possible iteration list:
   - Markdown highlighted text (like http://mdp.tylingsoft.com/)
