@@ -4,21 +4,26 @@ Here is a list of all possible features of the future MUTE editor.
 
 ### Pour arriver au niveau de Notepad
 - Accéder au document grace à l'URL seulement (comme dans MUTE actuel et Notepad Inria)
-- Stockage (LocalStorage et Bot de stockage)
-- Le choix de l'éditeur (faire un tableau comparatif de l'existant)
-- Import/export en formats: PDF, ODF, text brute, HTML, Microsoft Word.
-- Couleurs d'identification (qui a écrit quoi)
-- Gérer les pages
-- Annotation du document (suggestion de modification)
-- Document éphémère
+- Stockage (Bot de stockage)
+- Service d'annuaire des documents (local / bookmark)
+- Styles
+  - Le choix de l'éditeur (faire un tableau comparatif de l'existant)
 - Chat
-- Styles (tableaux...)
+- Toolbar
+- Keyboard shortcuts
+- Couleurs d'identification (qui a écrit quoi)
+- Import/export en formats: **PDF**, ODF, **text brute**, HTML, Microsoft Word.
+- Tableaux...
 
 ### Supplémentaires
+- Annotation du document (suggestion de modification)
+- Stockage (LocalStorage)
 - Service d'annuaire des documents (demander la liste des documents sur un stockage (Bot de stockage, un autre membre du réseau, Drive)).
 - Authentification
 - Sécurité
+- Document éphémère
 - Read-only mode
+- Gérer les pages
 - Mécanisme de confiance
 - Gestion de fichiers (à la Overleaf par exemple)
 - Multi cursor, multi selection
